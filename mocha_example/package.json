@@ -1,0 +1,20 @@
+{
+  "name": "mocha_example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "mochatest"
+  },
+  "author": "cory",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^5.1.2",
+    "mocha": "^11.0.1",
+    "node-fetch": "^2.6.1"
+  }
+}
